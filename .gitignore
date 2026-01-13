@@ -1,2 +1,4 @@
-*.csv
+drive/
+.config/
 .ipynb_checkpoints/
+__pycache__/
